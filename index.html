@@ -16,7 +16,7 @@
 
   <title>Sedema Máquinas Agrícolas | 30 Anos Fortalecendo o Agro</title>
 
-  <!-- Font Awesome (ícones) -->
+  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -47,7 +47,11 @@
           <li><a href="#produtos">Produtos</a></li>
           <li><a href="#empresa">Empresa</a></li>
           <li><a href="#contato">Contato</a></li>
-          <li><a href="politica-de-privacidade.html" class="nav-privacy"><i class="fa-solid fa-shield-halved"></i> Privacidade</a></li>
+          <li>
+            <button type="button" class="nav-privacy" id="openPrivacy">
+              <i class="fa-solid fa-shield-halved"></i> Privacidade
+            </button>
+          </li>
         </ul>
       </nav>
 
@@ -116,11 +120,11 @@
         <span class="section-tag"><i class="fa-solid fa-leaf"></i> Sobre Nós</span>
         <h2>Sedema Máquinas Agrícolas</h2>
         <p>
-          A <strong>Sedema Máquinas Agrícolas LTDA</strong> nasceu em <strong>11 de outubro de 1996</strong> com uma missão clara: 
+          A <strong>Sedema Máquinas Agrícolas LTDA</strong> nasceu em <strong>11 de outubro de 1996</strong> com uma missão clara:
           fornecer ao produtor rural equipamentos e peças de qualidade que impulsionem a produtividade no campo.
         </p>
         <p>
-          Sediada em <strong>Nonoai, Rio Grande do Sul</strong>, atuamos no comércio atacadista de máquinas, aparelhos e equipamentos para uso agropecuário, 
+          Sediada em <strong>Nonoai, Rio Grande do Sul</strong>, atuamos no comércio atacadista de máquinas, aparelhos e equipamentos para uso agropecuário,
           partes e peças. São mais de <strong>30 anos de experiência</strong> construindo relacionamentos duradouros com produtores, cooperativas e revendedores.
         </p>
         <ul class="sobre-lista">
@@ -321,6 +325,13 @@
           <label for="mensagem">Mensagem</label>
           <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?" required></textarea>
         </div>
+        <div class="form-group form-check">
+          <input type="checkbox" id="aceite" name="aceite" required />
+          <label for="aceite">
+            Li e concordo com a
+            <button type="button" class="link-privacy" id="openPrivacyForm">Política de Privacidade</button>.
+          </label>
+        </div>
         <button type="submit" class="btn btn-primary btn-block">
           <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
         </button>
@@ -329,7 +340,7 @@
     </div>
   </section>
 
-  <!-- ===== CTA WHATSAPP FLUTUANTE ===== -->
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
   <a href="https://wa.me/5554999732109" class="whats-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
     <span class="whats-tooltip">Fale conosco!</span>
@@ -339,6 +350,227 @@
   <button class="back-top" id="backTop" aria-label="Voltar ao topo">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
+
+  <!-- ===== MODAL POLÍTICA DE PRIVACIDADE ===== -->
+  <div class="privacy-modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" aria-hidden="true">
+    <div class="privacy-modal-backdrop" id="privacyBackdrop"></div>
+    <div class="privacy-modal-content">
+      <div class="privacy-modal-header">
+        <h2 id="privacyTitle"><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</h2>
+        <button type="button" class="privacy-close" id="privacyClose" aria-label="Fechar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="privacy-body">
+        <p class="privacy-updated"><strong>Última atualização:</strong> 06 de dezembro de 2026</p>
+
+        <p>
+          A <strong>Sedema Máquinas Agrícolas LTDA</strong>, inscrita no CNPJ sob o nº
+          <strong>01.474.705/0001-03</strong>, com sede na Avenida João Marcondes Lajus, nº 666,
+          Bairro Sede, Nonoai/RS, CEP 99600-000, doravante denominada simplesmente
+          <strong>"Sedema"</strong>, <strong>"nós"</strong> ou <strong>"Controladora"</strong>,
+          tem o compromisso de proteger e respeitar a sua privacidade, em conformidade com a
+          <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD)</strong>,
+          o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong>, o
+          <strong>Código de Defesa do Consumidor (Lei nº 8.078/1990)</strong> e demais
+          normativas aplicáveis, incluindo as políticas do <strong>Google Ads</strong>.
+        </p>
+
+        <h3>1. Definições</h3>
+        <ul>
+          <li><strong>Dados Pessoais:</strong> qualquer informação relacionada a pessoa natural identificada ou identificável.</li>
+          <li><strong>Titular:</strong> pessoa natural a quem se referem os dados pessoais.</li>
+          <li><strong>Tratamento:</strong> toda operação realizada com dados pessoais (coleta, armazenamento, uso, compartilhamento, eliminação, etc.).</li>
+          <li><strong>Controlador:</strong> a Sedema, responsável pelas decisões sobre o tratamento dos dados.</li>
+          <li><strong>Encarregado (DPO):</strong> pessoa indicada para atuar como canal de comunicação entre a Sedema, os titulares e a Autoridade Nacional de Proteção de Dados (ANPD).</li>
+        </ul>
+
+        <h3>2. Quais dados coletamos</h3>
+        <p>A Sedema pode coletar as seguintes categorias de dados pessoais:</p>
+        <ul>
+          <li><strong>Dados fornecidos por você:</strong> nome completo, e-mail, telefone/WhatsApp, mensagem enviada pelo formulário de contato, empresa e cargo (quando informado).</li>
+          <li><strong>Dados de navegação (coletados automaticamente):</strong> endereço IP, tipo de navegador, sistema operacional, páginas acessadas, data e hora de acesso, tempo de permanência, origem do acesso e identificadores de cookies.</li>
+          <li><strong>Dados de interação com anúncios:</strong> quando você clica em um anúncio nosso veiculado no Google Ads, podemos receber informações agregadas sobre a campanha, palavra-chave e conversão, sem identificar você individualmente.</li>
+        </ul>
+        <p>
+          <strong>Não coletamos dados pessoais sensíveis</strong> (origem racial ou étnica, convicção religiosa,
+          opinião política, filiação sindical, dados de saúde, vida sexual, dados genéticos ou biométricos),
+          nos termos do art. 5º, II, da LGPD.
+        </p>
+
+        <h3>3. Finalidades do tratamento</h3>
+        <p>Os dados pessoais coletados são utilizados para as seguintes finalidades:</p>
+        <ul>
+          <li>Responder a solicitações, dúvidas, orçamentos e mensagens enviadas pelo formulário ou WhatsApp;</li>
+          <li>Prestar atendimento comercial e suporte técnico relacionado aos produtos e serviços;</li>
+          <li>Enviar comunicações sobre produtos, promoções e novidades (mediante consentimento);</li>
+          <li>Melhorar a experiência de navegação, o desempenho do site e a segurança da informação;</li>
+          <li>Mensurar a eficácia de campanhas publicitárias veiculadas no Google Ads e em outras plataformas;</li>
+          <li>Cumprir obrigações legais, regulatórias e fiscais;</li>
+          <li>Exercer regularmente direitos em processos judiciais, administrativos ou arbitrais.</li>
+        </ul>
+
+        <h3>4. Bases legais</h3>
+        <p>O tratamento de dados pessoais pela Sedema é realizado com fundamento nas seguintes bases legais (art. 7º da LGPD):</p>
+        <ul>
+          <li><strong>Consentimento</strong> do titular (art. 7º, I) — para envio de comunicações de marketing e uso de cookies não essenciais;</li>
+          <li><strong>Execução de contrato</strong> ou procedimentos preliminares (art. 7º, V) — para atendimento de orçamentos e prestação de serviços;</li>
+          <li><strong>Cumprimento de obrigação legal ou regulatória</strong> (art. 7º, II) — para obrigações fiscais, contábeis e legais;</li>
+          <li><strong>Legítimo interesse</strong> do controlador (art. 7º, IX) — para segurança da informação, prevenção a fraudes e melhoria dos serviços;</li>
+          <li><strong>Exercício regular de direitos</strong> (art. 7º, VI) — em processos judiciais, administrativos ou arbitrais.</li>
+        </ul>
+
+        <h3>5. Compartilhamento de dados</h3>
+        <p>A Sedema <strong>não vende, aluga ou comercializa</strong> dados pessoais. O compartilhamento ocorre apenas nas seguintes hipóteses:</p>
+        <ul>
+          <li><strong>Provedores de serviços:</strong> empresas que atuam em nosso nome para hospedagem do site, envio de e-mails, atendimento via WhatsApp Business e ferramentas de análise;</li>
+          <li><strong>Google LLC:</strong> para fins de mensuração de audiência (Google Analytics) e veiculação de anúncios (Google Ads e remarketing), conforme políticas próprias do Google;</li>
+          <li><strong>Autoridades públicas:</strong> quando exigido por lei, ordem judicial ou requisição de autoridade administrativa competente;</li>
+          <li><strong>Parceiros comerciais:</strong> exclusivamente quando necessário para atender à sua solicitação e sempre com sua ciência.</li>
+        </ul>
+        <p>
+          Todos os terceiros contratados estão obrigados contratualmente a manter a confidencialidade
+          e a adotar medidas técnicas e administrativas de segurança da informação.
+        </p>
+
+        <h3>6. Cookies e tecnologias similares</h3>
+        <p>Utilizamos cookies e tecnologias semelhantes para melhorar sua experiência. Os cookies são classificados em:</p>
+        <ul>
+          <li><strong>Cookies essenciais:</strong> necessários para o funcionamento do site (navegação e segurança). Não podem ser desativados.</li>
+          <li><strong>Cookies de desempenho/analíticos:</strong> permitem medir e analisar o tráfego e o comportamento dos visitantes (ex.: Google Analytics).</li>
+          <li><strong>Cookies de funcionalidade:</strong> memorizam preferências e personalizam a experiência.</li>
+          <li><strong>Cookies de marketing/publicidade:</strong> utilizados pelo Google Ads para remarketing, medição de conversões e personalização de anúncios.</li>
+        </ul>
+        <p>
+          Você pode gerenciar ou desativar cookies nas configurações do seu navegador. A desativação de
+          cookies essenciais pode comprometer o funcionamento do site. Para saber mais sobre como o Google
+          utiliza cookies em anúncios, consulte
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.
+        </p>
+
+        <h3>7. Direitos do titular</h3>
+        <p>Nos termos do art. 18 da LGPD, você tem direito a:</p>
+        <ul>
+          <li>Confirmação da existência de tratamento dos seus dados;</li>
+          <li>Acesso aos dados pessoais tratados;</li>
+          <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;</li>
+          <li>Portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa;</li>
+          <li>Eliminação dos dados tratados com base no consentimento, exceto nas hipóteses de conservação previstas em lei;</li>
+          <li>Informação sobre entidades públicas e privadas com as quais realizamos compartilhamento;</li>
+          <li>Informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa;</li>
+          <li>Revogação do consentimento a qualquer momento;</li>
+          <li>Oposição ao tratamento realizado com fundamento em outra base legal, em caso de descumprimento da LGPD.</li>
+        </ul>
+        <p>
+          Para exercer seus direitos, envie solicitação para
+          <a href="mailto:sedemamaquinas@gmail.com">sedemamaquinas@gmail.com</a>,
+          informando seu nome completo e o direito que deseja exercer. Responderemos em até
+          <strong>15 (quinze) dias corridos</strong>, conforme recomendação da ANPD.
+        </p>
+
+        <h3>8. Retenção e eliminação dos dados</h3>
+        <p>
+          Os dados pessoais serão armazenados pelo tempo necessário ao cumprimento das finalidades para as
+          quais foram coletados, observados os prazos legais aplicáveis:
+        </p>
+        <ul>
+          <li><strong>Dados de contato (formulário e WhatsApp):</strong> até 5 (cinco) anos, para fins de histórico de atendimento e obrigações legais;</li>
+          <li><strong>Dados fiscais e contábeis:</strong> pelo prazo legal exigido pela legislação tributária (mínimo de 5 anos);</li>
+          <li><strong>Dados de navegação e cookies:</strong> conforme a configuração de cada ferramenta (geralmente até 24 meses);</li>
+          <li><strong>Dados de marketing:</strong> até a revogação do consentimento pelo titular.</li>
+        </ul>
+        <p>Após os prazos, os dados serão eliminados ou anonimizados de forma segura e irreversível.</p>
+
+        <h3>9. Segurança da informação</h3>
+        <p>
+          A Sedema adota medidas técnicas e administrativas apropriadas para proteger os dados pessoais
+          contra acessos não autorizados, destruição, perda, alteração, comunicação ou difusão, incluindo:
+          uso de conexões criptografadas (HTTPS), controle de acesso restrito, backups periódicos e
+          treinamento de colaboradores.
+        </p>
+        <p>
+          Em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares,
+          a Sedema comunicará a ANPD e os titulares afetados, nos termos do art. 48 da LGPD.
+        </p>
+
+        <h3>10. Transferência internacional de dados</h3>
+        <p>
+          Alguns provedores de serviços utilizados (como Google LLC e serviços de hospedagem em nuvem)
+          podem armazenar dados em servidores localizados fora do Brasil. Nesses casos, a Sedema garante
+          que a transferência observa os requisitos dos arts. 33 a 36 da LGPD, seja por meio de cláusulas
+          contratuais específicas, seja pela adoção de garantias adequadas de proteção.
+        </p>
+
+        <h3>11. Google Ads e remarketing</h3>
+        <p>
+          Este site utiliza o <strong>Google Ads</strong> e o <strong>Google Analytics</strong> para
+          mensurar a eficácia de campanhas publicitárias e personalizar anúncios exibidos em outros sites.
+          Essas ferramentas utilizam cookies próprios e de terceiros para identificar visitantes e registrar
+          conversões de forma agregada.
+        </p>
+        <p>
+          Você pode desativar a personalização de anúncios do Google acessando
+          <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.
+          Também é possível gerenciar cookies de terceiros por meio do
+          <a href="https://www.youronlinechoices.com/br/" target="_blank" rel="noopener">Your Online Choices</a>.
+        </p>
+
+        <h3>12. Menores de idade</h3>
+        <p>
+          O site da Sedema é destinado a maiores de 18 anos. Não coletamos intencionalmente dados de
+          crianças ou adolescentes. Caso identifique que dados de menor foram fornecidos sem o
+          consentimento dos responsáveis, entre em contato para que possamos eliminá-los.
+        </p>
+
+        <h3>13. Alterações nesta Política</h3>
+        <p>
+          Esta Política de Privacidade pode ser atualizada a qualquer momento para refletir mudanças
+          legais, técnicas ou operacionais. A versão vigente será sempre publicada nesta página, com a
+          data de atualização no topo. Recomendamos a consulta periódica.
+        </p>
+
+        <h3>14. Encarregado pelo Tratamento de Dados (DPO)</h3>
+        <p>
+          Para exercer seus direitos ou esclarecer dúvidas sobre o tratamento de dados pessoais, entre em
+          contato com nosso Encarregado:
+        </p>
+        <ul>
+          <li><strong>Encarregado:</strong> Sedema Máquinas Agrícolas LTDA</li>
+          <li><strong>E-mail:</strong> <a href="mailto:sedemamaquinas@gmail.com">sedemamaquinas@gmail.com</a></li>
+          <li><strong>Telefone:</strong> (54) 99973-2109</li>
+          <li><strong>Endereço:</strong> Av. João Marcondes Lajus, 666 — Sede, Nonoai/RS — CEP 99600-000</li>
+        </ul>
+
+        <h3>15. Autoridade Nacional de Proteção de Dados</h3>
+        <p>
+          Caso entenda que suas solicitações não foram atendidas adequadamente, você poderá peticionar
+          perante a <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong>, nos termos do
+          art. 18, §1º, da LGPD, por meio do site
+          <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">www.gov.br/anpd</a>.
+        </p>
+
+        <h3>16. Foro e legislação aplicável</h3>
+        <p>
+          Esta Política é regida pelas leis brasileiras. Eventuais controvérsias serão dirimidas no foro
+          da Comarca de Nonoai, Estado do Rio Grande do Sul, com renúncia a qualquer outro, por mais
+          privilegiado que seja.
+        </p>
+
+        <p class="privacy-footer-note">
+          Ao utilizar este site, você declara ter lido, compreendido e concordado com esta Política de
+          Privacidade.
+        </p>
+      </div>
+
+      <div class="privacy-modal-footer">
+        <button type="button" class="btn btn-primary" id="privacyAccept">
+          <i class="fa-solid fa-check"></i> Li e concordo
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
@@ -375,8 +607,16 @@
       <div>
         <h4>Legal</h4>
         <ul>
-          <li><a href="politica-de-privacidade.html"><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</a></li>
-          <li><a href="politica-de-privacidade.html#cookies"><i class="fa-solid fa-cookie-bite"></i> Política de Cookies</a></li>
+          <li>
+            <button type="button" class="link-privacy-footer" id="openPrivacyFooter">
+              <i class="fa-solid fa-shield-halved"></i> Política de Privacidade
+            </button>
+          </li>
+          <li>
+            <button type="button" class="link-privacy-footer" id="openPrivacyCookies">
+              <i class="fa-solid fa-cookie-bite"></i> Política de Cookies
+            </button>
+          </li>
           <li><a href="#empresa"><i class="fa-solid fa-building"></i> Dados da Empresa</a></li>
         </ul>
       </div>
